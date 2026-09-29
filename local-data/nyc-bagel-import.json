@@ -1,0 +1,516 @@
+{
+  "shops": [
+    {
+      "name": "Ess-a-Bagel",
+      "neighborhood": "Gramercy",
+      "address": "324 1st Ave, New York, NY 10009",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "everything bagel",
+        "scallion cream cheese",
+        "lox sandwich"
+      ],
+      "editorialSummary": "Ess-a-Bagel still reads as one of the city's defining classics: oversized, puffed, slightly sweet, and built for serious schmear and smoked fish. Recent editor guides keep returning to its consistency, scale, and old-school authority even in a more crowded field.",
+      "website": "https://www.essabagel.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater frames Ess-a-Bagel as a classic NYC institution, emphasizing its roots in a baking family and the shop's signature enormous bagels.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation highlights the shop's history, calling out the giant, highly consistent bagels and praising the everything bagel with scallion cream cheese.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out New York",
+          "publicationTier": "local",
+          "articleTitle": "NYC's beloved Ess-a-Bagel is bringing 'everything' to Time Out Market New York",
+          "articleUrl": "https://www.timeout.com/newyork/news/nycs-beloved-ess-a-bagel-is-bringing-everything-to-time-out-market-new-york-092221",
+          "publishedAt": "2021-09-22",
+          "excerpt": "Time Out treated Ess-a-Bagel as a beloved city staple important enough to anchor a Time Out Market opening.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "2788 Bagels (New Absolute Bagels)",
+      "neighborhood": "Upper West Side",
+      "address": "2788 Broadway, New York, NY 10025",
+      "priceRange": "$",
+      "orderStyle": "counter",
+      "specialties": [
+        "plain bagel",
+        "sesame bagel",
+        "lox and cream cheese"
+      ],
+      "editorialSummary": "The reboot at the former Absolute address has quickly been treated as a legitimate continuation rather than a cynical copy, with recent coverage stressing that the dense, blistered, slightly sweet style is intact. It lands as one of the strongest classic-leaning options on the Upper West Side.",
+      "website": null,
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation says the second coming of Absolute is just as good as the original, praising the smaller, denser bagels with crackly blisters and a little sweetness.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out New York",
+          "publicationTier": "local",
+          "articleTitle": "A new Absolute Bagels is opening on the Upper West Side!",
+          "articleUrl": "https://www.timeout.com/newyork/news/a-new-absolute-bagels-is-opening-on-the-upper-west-side-041525",
+          "publishedAt": "2025-04-15",
+          "excerpt": "Time Out framed the return of the shop as the comeback of a legendary address that defined the neighborhood's bagel culture.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Bo's Bagels",
+      "neighborhood": "Harlem",
+      "address": "235 W 116th St, New York, NY 10026",
+      "priceRange": "$$",
+      "orderStyle": "both",
+      "specialties": [
+        "everything bagel",
+        "za'atar bagel",
+        "specialty breakfast sandwiches"
+      ],
+      "editorialSummary": "Bo's wins praise for taking traditional fermentation and boil-and-bake technique seriously while keeping the menu lively with distinctive flavors and sandwiches. Critics consistently frame it as one of Harlem's most worthwhile breakfast destinations, with a strong crust-and-chew balance.",
+      "website": "https://www.bosbagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater praises Bo's for fermented, briefly boiled, traditionally made bagels with a crisp exterior and chewy interior, plus loaded house sandwiches.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation highlights Bo's dense chew, crisp bubbled crust, and adventurous flavors like three-cheese, za'atar, and pumpernickel cranberry.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Apollo Bagels",
+      "neighborhood": "East Village",
+      "address": "242 E 10th St, New York, NY 10003",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "plain bagel",
+        "sesame bagel",
+        "scallion cream cheese",
+        "lox"
+      ],
+      "editorialSummary": "Apollo is the sourdough-leaning modernist favorite in the current NYC conversation: minimalist, hot from the oven, tangy, and unusually crust-forward. Coverage agrees that it's divisive for purists, but also that the bagel itself is compelling enough to eat nearly naked.",
+      "website": "https://apollobagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater describes Apollo's product as sour and bubbly with a crunchy exterior, and argues that the stripped-down menu results in a great bagel.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "Two Buzzy New Bagel Shops Open in Lower Manhattan",
+          "articleUrl": "https://ny.eater.com/2024/3/4/24087998/new-bagel-shops-manhattan-apollo-mud-club-east-village-lower-east-side",
+          "publishedAt": "2024-03-04",
+          "excerpt": "Luke Fortney called Apollo's bagels some of the best-tasting around and suggested the bagel is strong enough to outshine its own toppings.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation says Apollo's nearly oven-temperature bagels pop when torn open and land closer to a tangy sourdough roll than a classic puffy bagel.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Utopia Bagels",
+      "neighborhood": "Whitestone",
+      "address": "1909 Utopia Pkwy, Whitestone, NY 11357",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "everything bagel",
+        "lox sandwich",
+        "cream cheese bagels"
+      ],
+      "editorialSummary": "Utopia is one of the consensus Queens heavyweights, balancing chew, inflation, and strong sandwich engineering without getting oversized or fussy. It keeps appearing in rankings as a benchmark of classic New York execution with modern citywide reach.",
+      "website": "https://www.utopiabagelsny.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater calls Utopia a Queens staple and quotes the co-owner on technique and proofing as the details that make the bagels stand out.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation praises the balance at Utopia: slightly chewy, not too dense, well inflated, and especially good at sandwich construction.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out New York",
+          "publicationTier": "local",
+          "articleTitle": "The everything bagel is the most popular one among New Yorkers",
+          "articleUrl": "https://www.timeout.com/newyork/news/the-everything-bagel-is-the-most-popular-one-among-new-yorkers-011322",
+          "publishedAt": "2022-01-13",
+          "excerpt": "Time Out reported that Utopia topped a list of the city's most popular bagel shops, ahead of Tal Bagels and Ess-a-Bagel.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Bagel Joint",
+      "neighborhood": "Greenpoint",
+      "address": "230 Calyer St, Brooklyn, NY 11222",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "miso everything bagel",
+        "wasabi cream cheese",
+        "gochujang sesame bagel"
+      ],
+      "editorialSummary": "Bagel Joint gives Greenpoint one of the more contemporary, globally inflected bagel menus in the city without abandoning the appetizing-shop format. Coverage highlights both the creative seasoning combinations and the fact that the shop still feels serious about bagel texture.",
+      "website": "https://www.bagel-joint.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater spotlights Bagel Joint's fusion-minded bagels, including miso everything and gochujang sesame, plus creative bakery specials.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation included Bagel Joint among the best spots in the city, reinforcing its relevance beyond simple novelty.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Liberty Bagels Midtown",
+      "neighborhood": "Midtown",
+      "address": "260 W 35th St, New York, NY 10001",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "jalapeno everything bagel",
+        "chipotle cream cheese",
+        "rainbow bagel"
+      ],
+      "editorialSummary": "Liberty Bagels is one of Midtown's high-line-energy crowd magnets: flashy, busy, sometimes gimmicky, but taken seriously enough by critics to remain in the recommendation mix. The strongest case for it is the size, gloss, chew, and flavor of the bagels underneath the over-the-top cream cheese menu.",
+      "website": "https://libertybagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation notes the constant line, then argues the big glossy bagels are pleasantly chewy and far from just social-media bait.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out New York",
+          "publicationTier": "local",
+          "articleTitle": "Are these really the best bagels in NYC?",
+          "articleUrl": "https://www.timeout.com/newyork/news/are-these-really-the-best-bagels-in-nyc-041524",
+          "publishedAt": "2024-04-15",
+          "excerpt": "Time Out treated Liberty as prominent enough to debate in a citywide best-bagel conversation, while acknowledging its flashy rainbow-bagel reputation.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "David's Bagels",
+      "neighborhood": "Gramercy",
+      "address": "273 1st Ave, New York, NY 10003",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "bacon egg and cheese",
+        "whole wheat bagel",
+        "pumpernickel bagel"
+      ],
+      "editorialSummary": "David's benefits from living in Ess-a-Bagel's shadow while still earning its own editorial affection for massive, sandwich-ready bagels and dependable breakfast execution. Critics like it most as a practical, highly satisfying neighborhood alternative that still feels very New York.",
+      "website": "https://www.davidsbagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation says David's is more than a backup for the Ess-a line, praising the BEC and the shop's big, yeasty, sandwich-friendly bagels.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Greenberg's Bagels",
+      "neighborhood": "Bedford-Stuyvesant",
+      "address": "1065 Bedford Ave, Brooklyn, NY 11216",
+      "priceRange": "$$",
+      "orderStyle": "both",
+      "specialties": [
+        "sausage egg and cheese",
+        "hash brown breakfast sandwich",
+        "classic bagels"
+      ],
+      "editorialSummary": "Greenberg's gets framed as a social scene and a bagel destination at once, with editors praising its just-baked softness and especially strong breakfast sandwiches. It reads as a newer-school Brooklyn favorite that still satisfies on texture, not just vibe.",
+      "website": "https://www.greenbergsbagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation recommends Greenberg's for thin, soft, just-baked bagels and singles out the sausage, egg, cheese, and hash brown sandwich.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Tal Bagels",
+      "neighborhood": "Upper East Side",
+      "address": "1228 Lexington Ave, New York, NY 10028",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "lox",
+        "nova",
+        "smoked salmon",
+        "cream cheese varieties"
+      ],
+      "editorialSummary": "Tal remains one of the city's most trusted all-purpose appetizing counters, especially for people who want serious smoked fish options without sacrificing hot-bagel reliability. Critics frame it less as trend food and more as a dependable, fast-moving New York favorite.",
+      "website": "https://www.talbagelsnyc.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater points to Tal's comprehensive smoked fish menu, hot bagels, fast service, and long-earned reputation as one of New York's favorites.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out New York",
+          "publicationTier": "local",
+          "articleTitle": "The everything bagel is the most popular one among New Yorkers",
+          "articleUrl": "https://www.timeout.com/newyork/news/the-everything-bagel-is-the-most-popular-one-among-new-yorkers-011322",
+          "publishedAt": "2022-01-13",
+          "excerpt": "Time Out listed Tal among the city's most popular bagel shops, placing it directly behind Utopia in its roundup.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "PopUp Bagels",
+      "neighborhood": "Greenwich Village",
+      "address": "177 Thompson St, New York, NY 10012",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "rip and dip bagels",
+        "cream cheese tubs",
+        "salted maple banana cream cheese"
+      ],
+      "editorialSummary": "PopUp Bagels is the current lightning rod in NYC bagel discourse: a Connecticut import with a deliberately different format and a product that many editors still take seriously. The consensus is that the bagels are good enough to warrant the argument, even when critics resist the no-slice, no-schmear ritual.",
+      "website": "https://www.popupbagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater recommends PopUp as a horizon-expanding stop, noting the smaller browner bagels and the shop's signature rip-and-dip format.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Time Out New York",
+          "publicationTier": "local",
+          "articleTitle": "PopUp Bagels",
+          "articleUrl": "https://www.timeout.com/newyork/restaurants/popup-bagels",
+          "publishedAt": "2025-10-16",
+          "excerpt": "Time Out says PopUp's glossy, airy bagels have found a real place in the city's bagel conversation despite the anti-traditional service model.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation still lists PopUp in honorable mentions, though with some skepticism about whether expansion has dulled the charm.",
+          "sentiment": "mixed"
+        }
+      ]
+    },
+    {
+      "name": "Bagel Talk",
+      "neighborhood": "Upper West Side",
+      "address": "368 Amsterdam Ave, New York, NY 10024",
+      "priceRange": "$",
+      "orderStyle": "counter",
+      "specialties": [
+        "bacon egg and cheese",
+        "whitefish",
+        "cream cheese and lox"
+      ],
+      "editorialSummary": "Bagel Talk appeals to people who want classic, chewy Upper West Side bagels without a lot of reinvention. Editorial coverage likes the chew, the sandwich flexibility, and even the slightly grudging no-toast ethos that became a little less absolute over time.",
+      "website": "https://bageltalk368.square.site/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater says the bagels at Bagel Talk have better chew than nearby alternatives and work equally well for classic breakfast sandwiches or smoked-fish builds.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "A Ranking of Bagels on the Upper West Side",
+          "articleUrl": "https://ny.eater.com/2024/1/17/24036469/best-upper-west-side-bagels",
+          "publishedAt": "2024-01-17",
+          "excerpt": "Eater's Upper West Side crawl singled Bagel Talk out as the neighborhood favorite and praised its exemplary plain bagel with plain cream cheese.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Murray's Bagels",
+      "neighborhood": "Greenwich Village",
+      "address": "500 Avenue of the Americas, New York, NY 10011",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "everything bagel",
+        "scallion cream cheese",
+        "smoked fish"
+      ],
+      "editorialSummary": "Murray's no longer feels like the most ascendant bagel shop in town, but critics still treat it as a deeply lovable Village standard with a reliable chew and strong appetizing counter. It's the kind of place that remains highly recommendable even when it slips from the very top tier.",
+      "website": "https://www.murraysbagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater NY",
+          "publicationTier": "major",
+          "articleTitle": "The Best Bagels in New York City, According to Eater Editors",
+          "articleUrl": "https://ny.eater.com/maps/best-bagels-nyc",
+          "publishedAt": "2026-03-02",
+          "excerpt": "Eater keeps Murray's in the citywide map, reflecting its durable place in the Village bagel canon.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation calls Murray's dependable and charming, praising its chew, browning, and old-memory style appeal even outside the top tier.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Bagel Oasis",
+      "neighborhood": "Fresh Meadows",
+      "address": "183-12 Horace Harding Expy, Queens, NY 11365",
+      "priceRange": "$",
+      "orderStyle": "counter",
+      "specialties": [
+        "plain bagel",
+        "everything bagel",
+        "classic schmears"
+      ],
+      "editorialSummary": "Bagel Oasis represents a gentler, older-school Queens lineage: lighter and more toast-like than the current hype leaders, but still memorable enough to make editorial honorable-mention lists. It's a useful counterpoint to denser, trendier shops and expands the city's bagel map beyond the usual Manhattan-Brooklyn arguments.",
+      "website": "https://www.bageloasis.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation says Bagel Oasis lingers in your mind because the bagels are unusually light and toast-like, with tiny blister bumps from high-heat baking.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Brooklyn Bagel & Coffee Company",
+      "neighborhood": "Astoria",
+      "address": "35-05 Broadway, Astoria, NY 11106",
+      "priceRange": "$$",
+      "orderStyle": "both",
+      "specialties": [
+        "french toast bagel",
+        "lox sandwiches",
+        "rotating cream cheeses"
+      ],
+      "editorialSummary": "Brooklyn Bagel & Coffee Company remains a practical crowd-pleaser rather than a purist's trophy shop, but editors still call out its moist, fluffy bagels and broad sandwich-spread appeal. The French toast bagel gives it a recognizable signature and helps explain its staying power.",
+      "website": "https://bkbagel.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The 22 Best Bagels In NYC",
+          "articleUrl": "https://www.theinfatuation.com/new-york/guides/best-bagels-nyc",
+          "publishedAt": "2026-03-13",
+          "excerpt": "The Infatuation's honorable mention praises the original Astoria shop for fluffy, moist bagels and specifically recommends the eggy French toast bagel.",
+          "sentiment": "recommended"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "shops": [
+    {
+      "name": "R&A Sourdough",
+      "neighborhood": "Ravenswood",
+      "address": "1938 W Lawrence Ave, Chicago, IL 60640",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "za'atar bagel",
+        "oats and honey bagel",
+        "The Youngster sandwich",
+        "maple cinnamon schmear"
+      ],
+      "editorialSummary": "R&A is the clearest current consensus pick in Chicago's bagel scene, with critics repeatedly praising its hand-rolled sourdough bagels for tang, loft, and a lightly bubbled crust. It reads as both technically serious and flexible enough to support strong sandwiches, schmears, and classic deli builds.",
+      "website": "https://randasourdough.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says R&A has the best bagels in the city, praising the tangy sourdough crumb, lightly bubbled crust, and creative flavors like rosemary and pink salt, za'atar, and oats and honey.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out highlights R&A's pandemic-started operation and says the bakery now turns out classic deli bagels plus strong sandwiches, bagel dogs, and weekend cinnamon rolls.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Steingold's of Chicago",
+      "neighborhood": "Lakeview",
+      "address": "3737 N Southport Ave, Chicago, IL 60613",
+      "priceRange": "$$",
+      "orderStyle": "both",
+      "specialties": [
+        "everything bagel",
+        "lox board",
+        "bacon egg and cheese",
+        "pumpkin pie bagel"
+      ],
+      "editorialSummary": "Steingold's is one of the city's most durable modern-deli success stories, landing praise from multiple guides for bagels that balance crunch, softness, and strong seasoning. Critics also like that it treats the bagel as part of a full deli program rather than a standalone stunt.",
+      "website": "https://www.steingoldsdeli.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater Chicago",
+          "publicationTier": "major",
+          "articleTitle": "Where to Find Bagels in Chicago",
+          "articleUrl": "https://chicago.eater.com/maps/great-bagel-spots-chicago",
+          "publishedAt": "2024-05-13",
+          "excerpt": "Eater says Steingold's bagels are widely considered some of the best in town, spanning classics and more novel flavors from everything to pumpkin pie.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation calls the everything bagel near perfection, praising the crunchy golden crust, generous seasoning, and soft but not mushy dough.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out says Steingold's contemporary deli serves exceptional New York-style bagels that many consider among the city's best.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "BroBagel",
+      "neighborhood": "Wicker Park",
+      "address": "1931 W North Ave, Chicago, IL 60622",
+      "priceRange": "$",
+      "orderStyle": "counter",
+      "specialties": [
+        "garlic bagel",
+        "sriracha spread",
+        "lox sandwich",
+        "vegan tofu sandwich"
+      ],
+      "editorialSummary": "BroBagel gets recommended as a straightforward, chewy New York-style option with especially good garlic bagels and sandwich utility. It isn't presented as the most refined bagel in Chicago, but critics consistently like the crust, heft, and practical pleasure of the menu.",
+      "website": "https://www.brobagel.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says BroBagel's New York-style bagels have a crackly crust, springy interior, and enough heft to support thick layers of cream cheese and breakfast fillings.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out recommends the spicy-sweet sriracha spread on BroBagel's garlic bagel and praises its pleasantly chewy texture.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Mindy's Bakery",
+      "neighborhood": "Wicker Park",
+      "address": "1623 N Milwaukee Ave, Chicago, IL 60647",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "za'atar bagel",
+        "garlic challah bagel",
+        "chive pesto cream cheese",
+        "lox cream cheese"
+      ],
+      "editorialSummary": "Mindy's treats bagels like part of a broader pastry program, and the result reads more bakery-luxurious than deli-orthodox: soft, airy, and early-selling. Critics consistently point to texture, rotating flavors, and strong cream cheese pairings as the reasons to get there right when the doors open.",
+      "website": "https://www.mindysbakery.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater Chicago",
+          "publicationTier": "major",
+          "articleTitle": "Where to Find Bagels in Chicago",
+          "articleUrl": "https://chicago.eater.com/maps/great-bagel-spots-chicago",
+          "publishedAt": "2024-05-13",
+          "excerpt": "Eater calls Mindy's Bakery a pillar of Chicago's bagel scene and points to top-notch bagels paired with fun spreads.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation praises Mindy's soft, light bagels with lots of air pockets and a golden chewy crust, recommending a tear-and-dunk approach with chive pesto or lox cream cheese.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out says to arrive early for Mindy's bagels and bialys, noting standard and rotating flavors such as za'atar and the popular giardiniera cream cheese.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Tilly Bagel Shop",
+      "neighborhood": "South Loop",
+      "address": "34 E Balbo Dr, Chicago, IL 60605",
+      "priceRange": "$",
+      "orderStyle": "counter",
+      "specialties": [
+        "cacio e pepe bagel",
+        "Chicago bagel",
+        "caramelized onion cream cheese",
+        "crispy potato sandwich"
+      ],
+      "editorialSummary": "Tilly has become one of the clearest examples of a self-conscious Chicago-style bagel: sourdough-based, fluffy, lightly blistered, and creative without feeling unserious. Guides consistently treat it as one of the city's most important newer shops, especially for people who want originality and strong cream cheese flavors.",
+      "website": "https://tillybagelshop.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says Tilly's sourdough-based bagels are fluffy and chewy with a thin blistered crust, and recommends ripping and dunking them into creative housemade cream cheeses.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out highlights Hannah Tillett's rise from virtual bagel business to brick-and-mortar shop and praises the Chicago-style sourdough bagels and weekly creative flavors.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Bagel Miller",
+      "neighborhood": "Lincoln Square",
+      "address": "4655 N Lincoln Ave, Chicago, IL 60625",
+      "priceRange": "$",
+      "orderStyle": "both",
+      "specialties": [
+        "Grand Lox",
+        "giardiniera schmear",
+        "gochujang schmear",
+        "Chicago-style sandwich"
+      ],
+      "editorialSummary": "Bagel Miller is less about extreme delicacy than about brawny structure and deli imagination, with thick bagels built for smoked fish and assertive schmears. Coverage frames it as a successful post-pandemic pivot that broadened Chicago's bagel identity rather than just copying New York.",
+      "website": "https://bagelmiller.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says Bagel Miller's thick, bready bagels have the structural integrity for very filling sandwiches and that the giardiniera and gochujang schmears are the standout move.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out points to smoked salmon and pastrami sandwiches, varied schmears, and the patio-friendly Lincoln Square setup as part of Bagel Miller's appeal.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Chicago Magazine",
+          "publicationTier": "local",
+          "articleTitle": "Restaurant Reboots",
+          "articleUrl": "https://www.chicagomag.com/chicago-magazine/april-2023/restaurant-reboots/",
+          "publishedAt": "2023-04-12",
+          "excerpt": "Chicago Magazine says the revamped shop focuses on fat, chewy bagels and cites the creative gochujang and giardiniera schmears as evidence of a bolder new direction.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Rosca",
+      "neighborhood": "Pilsen",
+      "address": "1857 W 16th St, Chicago, IL 60608",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "Mexican everything bagel",
+        "mango pepita with Tajin",
+        "churro bagel",
+        "cafe de olla cold brew"
+      ],
+      "editorialSummary": "Rosca is one of the most distinctive entries in Chicago's current bagel wave, explicitly working Mexican flavors into the format rather than chasing East Coast fidelity. Critics like it for heavily seasoned, flavor-forward bagels that can stand on their own without much schmear support.",
+      "website": null,
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation praises Rosca's thick, heavily seasoned bagels with Mexican flavors like chile-ancho everything, mango and pepita with Tajin, and a just-sweet-enough churro bagel.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Beachwater Bagels at Middle Brow Bungalow",
+      "neighborhood": "Logan Square",
+      "address": "2840 W Armitage Ave, Chicago, IL 60647",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "seeded bagel",
+        "swirls bagel",
+        "trout schmear",
+        "twice-baked sourdough bagel"
+      ],
+      "editorialSummary": "Beachwater is one of Chicago's buzziest newer bagel projects, leaning into dark, pizza-oven char and sourdough tang rather than classic deli neatness. Coverage suggests the lines are justified: the bagels are unusual, visually dramatic, and texturally memorable.",
+      "website": "https://www.beachwaterbagels.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says Beachwater's alarmingly charred crust contrasts beautifully with a spongy interior and recommends ordering the trout schmear.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Eater Chicago",
+          "publicationTier": "major",
+          "articleTitle": "Chicagoans Can’t Stop Lining Up for These Saturday Morning Bagels",
+          "articleUrl": "https://chicago.eater.com/2025/3/14/24385959/beachwater-bagels-chicago-middle-brow-bungalow-pop-up-lines-logan-square",
+          "publishedAt": "2025-03-14",
+          "excerpt": "Eater describes Beachwater's twice-baked sourdough bagels as dense and pizza-oven-charred, noting the long Saturday lines and the seeded, swirls, and plain varieties.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Holey Dough & Co.",
+      "neighborhood": "Little Italy",
+      "address": null,
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "plain bagel",
+        "rip-and-dip bagels",
+        "limited drop bagels"
+      ],
+      "editorialSummary": "Holey Dough represents the scarcity-model side of Chicago's bagel boom: pop-up, limited, and difficult to secure, but strong enough to make critics forgive the hassle. The main draw is a huge, squishy bagel that performs especially well when eaten simply or torn apart.",
+      "website": null,
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation calls Holey Dough Chicago's best new bagels, while warning that the limited Tuesday drops sell out in seconds and require obsessive phone refreshing.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    },
+    {
+      "name": "Zeitlin's Delicatessen",
+      "neighborhood": "Lincoln Park",
+      "address": "2203 N Clybourn Ave, Chicago, IL 60614",
+      "priceRange": "$$",
+      "orderStyle": "both",
+      "specialties": [
+        "smoked salmon sandwich",
+        "everything bagel",
+        "chive cream cheese",
+        "Reuben bagel sandwich"
+      ],
+      "editorialSummary": "Zeitlin's lands in the sweet spot between bagel specialist and new-school Jewish deli, with editorial praise centering on chew, moderate size, and strong smoked fish execution. It feels less flashy than some of the newer shops, but more complete as a deli experience.",
+      "website": "https://www.zeitlinsdeli.com/",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation praises Zeitlin's chewy, dense bagels and specifically recommends the smoked salmon sandwich on everything with chive cream cheese.",
+          "sentiment": "highly_praised"
+        },
+        {
+          "publication": "Eater Chicago",
+          "publicationTier": "major",
+          "articleTitle": "A Jewish Deli Rolls Into Lincoln Park With Reuben Bagel Sandwiches",
+          "articleUrl": "https://chicago.eater.com/restaurant-news/165508/zeitlins-delicatessen-opens-jewish-deli-lincoln-park",
+          "publishedAt": "2025-10-31",
+          "excerpt": "Eater says Zeitlin's built its following through farmers markets and pop-ups before opening a standalone deli centered on dense, chewy New York-inspired bagels and a broader sandwich menu.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "Gotham Bagels",
+      "neighborhood": "South Loop",
+      "address": "520 S Plymouth Ct, Chicago, IL 60605",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "everything bagel",
+        "BEC",
+        "pumpernickel bagel",
+        "lox platters"
+      ],
+      "editorialSummary": "Gotham is one of Chicago's more direct New York-style propositions: large, soft, chewy, and built for platters and sandwiches. Critics acknowledge the Madison origin story but mostly judge the bagels on texture, and the verdict is favorable.",
+      "website": "https://www.gothambagels.com/chicago",
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says Gotham's bagels are big, bready, and chewy despite the Wisconsin roots, and calls the BEC especially well proportioned.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out calls Gotham a cult favorite with authentically New York-style bagels that are large, soft, and chewy, plus platter options for groups.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "The Bagelers Coffeehouse",
+      "neighborhood": "Lincoln Park",
+      "address": "2461 N Lincoln Ave, Chicago, IL 60614",
+      "priceRange": "$",
+      "orderStyle": "both",
+      "specialties": [
+        "giardiniera cream cheese",
+        "The Butcher sandwich",
+        "jalapeno cheddar bagel",
+        "blueberry bagel"
+      ],
+      "editorialSummary": "The Bagelers is a useful reminder that Chicago's bagel bench runs deeper than the newest hype spots, with multiple guides praising its housemade kettle-boiled bagels and work-friendly cafe setup. It earns points more for consistency and bagel-sandwich usefulness than for trendiness.",
+      "website": "https://www.thebagelers.com/",
+      "sourceMentions": [
+        {
+          "publication": "Eater Chicago",
+          "publicationTier": "major",
+          "articleTitle": "Where to Find Bagels in Chicago",
+          "articleUrl": "https://chicago.eater.com/maps/great-bagel-spots-chicago",
+          "publishedAt": "2024-05-13",
+          "excerpt": "Eater says The Bagelers kettle-boils its bagels and describes them as a sweeter Chicago-style twist.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation praises The Bagelers' soft doughy interior, light crust, strong housemade cream cheeses, and the salami-mortadella-coppa Butcher sandwich.",
+          "sentiment": "recommended"
+        },
+        {
+          "publication": "Time Out Chicago",
+          "publicationTier": "local",
+          "articleTitle": "The 22 best bagels in Chicago",
+          "articleUrl": "https://www.timeout.com/chicago/restaurants/best-bagels-in-chicago",
+          "publishedAt": "2024-08-13",
+          "excerpt": "Time Out likes The Bagelers as a day-long neighborhood stop for kettle-boiled bagels, garlic-chive or giardiniera cream cheese, and hearty breakfast sandwiches.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "El Bagelero",
+      "neighborhood": "Bucktown",
+      "address": "1961 N Western Ave, Chicago, IL 60647",
+      "priceRange": "$$",
+      "orderStyle": "counter",
+      "specialties": [
+        "El Machismo sandwich",
+        "Los Carnitas sandwich",
+        "jalapeno cheddar bagel",
+        "Mexican bagel sandwiches"
+      ],
+      "editorialSummary": "El Bagelero is less a bagel purist's temple than a strong sandwich shop that happens to do very credible bagels. Critics respond most to the chewy center, sturdy crust, and Mexican-leaning sandwich combinations built on top of them.",
+      "website": null,
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says El Bagelero's bagels have a solid crust and pleasantly chewy center, with Mexican-leaning sandwiches like El Machismo and Los Carnitas standing out.",
+          "sentiment": "recommended"
+        }
+      ]
+    },
+    {
+      "name": "All Together Now",
+      "neighborhood": "Ukrainian Village",
+      "address": "2119 W Chicago Ave, Chicago, IL 60622",
+      "priceRange": "$$",
+      "orderStyle": "both",
+      "specialties": [
+        "everything bagel",
+        "plain bagel",
+        "creamed trout bagel sandwich"
+      ],
+      "editorialSummary": "All Together Now only does bagels at specific brunch windows, but the scarcity feels earned: critics describe them as beautifully formed, buttery, and pillowy rather than dense or aggressively chewy. It's one of the more restaurant-ish bagel experiences in the city.",
+      "website": null,
+      "sourceMentions": [
+        {
+          "publication": "The Infatuation",
+          "publicationTier": "local",
+          "articleTitle": "The Best Bagels In Chicago",
+          "articleUrl": "https://www.theinfatuation.com/chicago/guides/best-bagels-chicago",
+          "publishedAt": "2026-03-02",
+          "excerpt": "The Infatuation says All Together Now's limited weekend bagels have a just-crispy-enough buttery crust and a pillowy interior that lingers in your memory long after brunch.",
+          "sentiment": "highly_praised"
+        }
+      ]
+    }
+  ]
+}
