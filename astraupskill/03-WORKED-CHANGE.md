@@ -1,12 +1,50 @@
-# Worked create change
+# Worked change
 
-Before, createShopStore read the store and immediately built a shop with payload.cityId. After, it checks `store.cities.some(city => city.id === payload.cityId)` and throws `City not found.` before generating now or pushing.
+## The diff
 
-Valid city 7 creates slug good-shop and writes once. City 999 throws and leaves serialized shops and write count unchanged.
+```bash
+diff <(tr -d '\r' < astraupskill/snapshots/src-lib-store.ts.before) <(tr -d '\r' < src/lib/store.ts)
+```
 
-Compare [snapshot](snapshots/src-lib-store.ts.before) to [source](../src/lib/store.ts). The minimal diff enforces parent existence without broad schema changes.
+```
+327a328,330
+>   if (!store.cities.some((city) => city.id === payload.cityId)) {
+>     throw new Error("City not found.");
+>   }
+```
 
-Diff prompt: identify the exact line before timestamp creation and explain why its position prevents partial writes. 
- This keeps valid catalog writes unchanged.
+That is the whole source change. Before it, `createShopStore` went straight from `readStore()` to `const now = new Date().toISOString()`, and wrote `cityId: payload.cityId` into the new shop unchecked.
 
-The accepted positive fixture starts with shop id nine, so the next id must be ten. Existing rows and cities must survive serialization unchanged. Name whitespace is trimmed, an empty address becomes null, duplicate specialties collapse and publication remains false. Actual utility functions execute for text and array cleanup; slugify itself is an explicit adapter, so only its options and propagation are asserted. This distinction prevents a passing test from claiming coverage of a third-party algorithm it never loaded. The source patch remains the small parent guard; broader tests protect the surrounding valid behavior.
+## Why this shape
+
+- **`some`, not `find`.** The function only needs a yes/no answer. Nothing from the city is copied into the shop.
+- **Same message as the existing import path.** `ingestManualResearchStore` already refuses an unknown city with `City not found for import.` (`store.ts:455-459`). The two write paths into `shops` now agree that a parent must exist.
+- **A plain `Error`.** The store never picks HTTP statuses. The route's catch-all turns the message into a 400 (`route.ts:55-60`). Whether a missing parent should be 404 or 422 instead is a route decision; see 06.
+- **No change to `nextId`, slugging or text cleaning.** Valid creates behave exactly as before.
+
+## What a valid create produces
+
+Test 1 starts from a store with city 7 and one existing shop, `{ id: 9, cityId: 7, name: 'Existing' }`. It creates with name `' Good Shop '`, address `'   '`, and specialties `[' plain ', 'plain', '']`. The result:
+
+| Field | Value | Why |
+|---|---|---|
+| `id` | `10` | `nextId` is max id + 1 (`store.ts:78-80`) |
+| `cityId` | `7` | |
+| `name` | `'Good Shop'` | `.trim()` (line 336) |
+| `slug` | `'good-shop'` | `createSlug`; slugify is stubbed in the test, so only the options `{ lower, strict, trim }` are checked |
+| `address` | `null` | `cleanNullableText` maps whitespace-only to `null` (`src/lib/utils.ts:16-23`) |
+| `specialties` | `['plain']` | `cleanStringArray` trims, drops empties, dedupes (`utils.ts:25-37`) |
+| `isPublished` | `false` | new shops are drafts |
+| `createdAt` | equal to `updatedAt` | one `now` |
+
+The saved JSON keeps shop 9 byte-for-byte, appends shop 10, and leaves `cities` unchanged. `writeFile` is called exactly once.
+
+## What a rejected create produces
+
+Called with `cityId: 999`, or with the string `'7'`:
+
+- `readStore` runs, including `mkdir`
+- the guard throws `City not found.`
+- `writeFile` is never called and the serialized store is byte-identical
+
+The route would answer `400 { "error": "City not found." }`. That last step is source-reviewed only; no test executes the route.

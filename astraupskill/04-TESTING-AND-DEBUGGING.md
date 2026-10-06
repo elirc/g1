@@ -1,12 +1,50 @@
-# Test the orphan boundary
+# Testing and debugging
 
-The Node VM command executes production TypeScript with explicit fs/promises, path, scoring, schema, and utility contracts. readFile returns fixture JSON and writeFile records calls.
+## The harness
 
-The positive test proves the child contains cityId and write occurs. The negative test proves error text and zero writes; nonempty fixture prevents vacuous results.
+`tests/runtime-shop-city.test.mjs` (41 lines) loads the **real** `src/lib/store.ts` through `tests/helpers/load-typescript.mjs`. The loader:
 
-Debug readStore output, city lookup, shop construction, and writeStore. Links: [test](../tests/runtime-shop-city.test.mjs), [loader](../tests/helpers/load-typescript.mjs), [store](../src/lib/store.ts). Limits exclude native database behavior.
+- strips types with `node:module`'s `stripTypeScriptTypes`
+- evaluates the result as a `vm.SourceTextModule`
+- resolves `@/...` to real files under `src/`
+- uses a stub for every other import
+- throws `Unstubbed external dependency` for any import nobody stubbed
 
-Debug prompt: remove the city guard and observe the rejection assertion fail. 
- The fixture is intentionally nonempty.
+That is why the command needs `--experimental-vm-modules`, and why no `npm install` is required.
 
-The four accepted cases use fresh serialized fixtures. The negative matrix includes an unknown numeric id and a string containing the valid number, demonstrating strict comparison at the store boundary. A write-error case preserves error identity and records one attempted write, while a repeated-create case checks ids ten and eleven. The fixture's write adapter throws before saving bytes; real filesystem failures can behave differently. Do not infer atomic writes or rollback from that test. Debug the first mismatch in returned payload, serialized bytes or call count rather than assuming every failed assertion points at the city guard.
+What is real and what is stubbed (test lines 11-23):
+
+| Import | In the test |
+|---|---|
+| `node:fs/promises` | stub: `readFile` returns `storage.json`; `writeFile` counts calls and can throw `storage.error` (line 10) |
+| `node:path` | stub: `join`/`dirname` on `/` strings |
+| `process.cwd()` | global stub returning `/stage` |
+| `@/lib/utils` | **real**, so `cleanNullableText` and `cleanStringArray` actually run |
+| `slugify` (imported by utils) | stub: asserts the options are `lower`, `strict` and `trim`, then does a simple lowercase-and-dash |
+| `clsx`, `@/lib/scoring`, `@/lib/research-schema` | stubs, unused by `createShopStore` |
+
+`reset()` (line 9) puts back a store holding city 7 and shop 9 before each case. The fixture is never empty, so "nothing was written" cannot pass vacuously.
+
+## The four cases
+
+| # | Line | Proves |
+|---|---|---|
+| 1 | 26 | A valid parent gives id 10, normalized fields, one write; existing rows and cities survive serialization |
+| 2 | 31 | `cityId` 999 and the string `'7'` both reject with `/City not found/`, with zero writes and identical bytes |
+| 3 | 34 | A `writeFile` failure propagates as the *same* error object (`e => e === error`), with one attempted write and no new row saved |
+| 4 | 38 | Two valid creates give ids 10 and 11 with the **same slug**, two writes and three shops (current duplicate-name policy) |
+
+## Reading failures
+
+- **Test 2 fails with `Missing expected rejection.`.** The guard is gone, or its comparison no longer rejects. Verified: deleting lines 328-330 fails exactly this test.
+- **Test 1 `shop.id` is not 10.** `nextId` changed, or `reset()` did not run.
+- **Test 1 fails inside the slugify stub's `assert.equal(options.strict, true)`.** `createSlug` options changed in `utils.ts:8-14`.
+- **`Unstubbed external dependency: X`.** `store.ts` gained an import. Add an explicit stub rather than loosening the loader.
+- **`Cannot resolve test source`.** The root is computed from the test file's own location (line 6), so this usually means an `@/` path typo in `store.ts`.
+
+## What is not exercised
+
+- The route (Zod, `ensureAdminRequest`, the 400 mapping).
+- A real filesystem: real `writeFile` can partially write; the stub cannot.
+- Concurrency across requests or processes.
+- `db/` (unused), and the other write functions in `store.ts` (05 Exercises 3-5 cover some).
